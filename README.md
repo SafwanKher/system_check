@@ -1,0 +1,1 @@
+# This is a tiny program that prints information about computer setup.
